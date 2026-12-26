@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "xgameclient",
+    "name": "XGAME Client",
+    "description": "XGAME Client - Minecraft 1.8.9 PvP Client",
+    "version": "0.1 Alpha",
+    "mcversion": "1.8.9",
+    "authorList": ["XGAME Team"],
+    "credits": "XGAME",
+    "url": "",
+    "updateUrl": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
